@@ -14,15 +14,6 @@
 
 ---
 
-## 🚀 Latest projects
-
-| Project | What it does |
-| --- | --- |
-| [**Autonomous Drone Inspection**](https://github.com/Ettayeb03/Autonomous-Drone-Inspection) | A drone inspects industrial façades in a Webots simulation. YOLO detects five types of damage, including cracks and corrosion. A dashboard groups findings by mission. <br><br> `Webots` `YOLO` `PyTorch` `OpenCV` `FastAPI` `React` |
-| [**SmartCommerce**](https://github.com/Ettayeb03/SmartCommerce) | Spark analyzes online sales to segment customers, recommend products and forecast demand for 7 or 30 days. A Streamlit dashboard tracks simulated sales in real time. <br><br> `Apache Spark` `Scala` `MLlib` `GraphX` `PostgreSQL` `Streamlit` |
-
----
-
 ## 👨‍💻 About Me
 
 I'm a **5th-year Computer Engineering student specialized in Data & Artificial Intelligence at EMSI Marrakech**.
@@ -44,6 +35,48 @@ I'm currently looking for a **PFE opportunity in Data Science, Artificial Intell
 ---
 
 # 🚀 Featured Projects
+
+## 🚁 Autonomous Drone Inspection
+
+### Industrial Inspection in a Simulated Factory
+
+🔗 [View Repository](https://github.com/Ettayeb03/Autonomous-Drone-Inspection)
+
+An autonomous drone inspects industrial façades in Webots. A YOLO model analyzes camera images to identify structural defects.
+
+### Key Features
+
+* 🛸 Autonomous navigation in a simulated industrial environment
+* 🔍 Detection of cracks, leaks, material detachment, corrosion and bulges
+* 📊 Dashboard for reviewing detections by inspection mission
+
+### Technologies
+
+`Python` `Webots` `YOLO` `PyTorch` `OpenCV` `FastAPI` `React` `PostgreSQL`
+
+---
+
+## 🛒 SmartCommerce
+
+### E-commerce Analytics and Demand Forecasting
+
+🔗 [View Repository](https://github.com/Ettayeb03/SmartCommerce)
+
+A local analytics platform that uses Apache Spark to explore buying patterns, recommend products and forecast demand.
+
+### Key Features
+
+* 👥 Customer segmentation with K-Means
+* 🎯 Product recommendations with ALS
+* 🛍️ Analysis of products frequently bought together using GraphX
+* 📈 Demand forecasts for the next 7 or 30 days
+* 📊 Live dashboard for simulated sales and stock alerts
+
+### Technologies
+
+`Python` `Apache Spark` `Scala` `MLlib` `GraphX` `Structured Streaming` `PostgreSQL` `Streamlit`
+
+---
 
 ## 📄 Gestion_documents_par_IA
 
