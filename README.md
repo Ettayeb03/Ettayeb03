@@ -14,6 +14,15 @@
 
 ---
 
+## 🚀 Latest projects
+
+| Project | What it does |
+| --- | --- |
+| [**Autonomous Drone Inspection**](https://github.com/Ettayeb03/Autonomous-Drone-Inspection) | A drone inspects industrial façades in a Webots simulation. YOLO detects five types of damage, including cracks and corrosion. A dashboard groups findings by mission. <br><br> `Webots` `YOLO` `PyTorch` `OpenCV` `FastAPI` `React` |
+| [**SmartCommerce**](https://github.com/Ettayeb03/SmartCommerce) | Spark analyzes online sales to segment customers, recommend products and forecast demand for 7 or 30 days. A Streamlit dashboard tracks simulated sales in real time. <br><br> `Apache Spark` `Scala` `MLlib` `GraphX` `PostgreSQL` `Streamlit` |
+
+---
+
 ## 👨‍💻 About Me
 
 I'm a **5th-year Computer Engineering student specialized in Data & Artificial Intelligence at EMSI Marrakech**.
